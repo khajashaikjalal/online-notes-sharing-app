@@ -1,0 +1,126 @@
+.container {
+    min-height: 100vh;
+    background-color: var(--bg-cream);
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.loading {
+    font-size: 18px;
+    color: var(--text-grey);
+    margin-top: 100px;
+}
+
+.errorCard {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    max-width: 400px;
+    width: 100%;
+    margin-top: 60px;
+}
+
+.errorCard h2 {
+    color: #DC2626;
+    margin-bottom: 16px;
+}
+
+.errorCard p {
+    color: var(--text-grey);
+    margin-bottom: 24px;
+}
+
+.card {
+    background: white;
+    max-width: 800px;
+    width: 100%;
+    border-radius: 24px;
+    padding: 60px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-light);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.date {
+    color: var(--text-grey);
+    font-size: 14px;
+}
+
+.badge {
+    background-color: #ECFDF5;
+    color: #059669;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.shareBtn {
+    color: var(--primary-orange);
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.title {
+    font-size: 40px;
+    font-weight: 800;
+    color: var(--text-dark);
+    margin-bottom: 32px;
+    line-height: 1.2;
+}
+
+.content {
+    font-size: 18px;
+    line-height: 1.8;
+    color: var(--text-dark);
+    white-space: pre-wrap;
+}
+
+.content p {
+    margin-bottom: 1.5em;
+}
+
+.footer {
+    margin-top: 60px;
+    padding-top: 40px;
+    border-top: 1px solid var(--border-light);
+    display: flex;
+    justify-content: center;
+}
+
+.homeBtn {
+    display: flex;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .card {
+        padding: 32px;
+    }
+
+    .title {
+        font-size: 32px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+}

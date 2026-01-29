@@ -1,0 +1,83 @@
+.section {
+    padding: 100px 0;
+    background-color: white;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+.subtitle {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary-orange);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 12px;
+}
+
+.title {
+    font-size: 48px;
+    font-weight: 800;
+    color: var(--text-dark);
+}
+
+.highlight {
+    color: var(--primary-orange);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 32px;
+}
+
+.card {
+    padding: 40px;
+    background-color: var(--bg-cream);
+    border-radius: 24px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.stars {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 20px;
+}
+
+.quote {
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--text-dark);
+    font-style: italic;
+    margin-bottom: 24px;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.name {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+}
+
+.role {
+    font-size: 14px;
+    color: var(--text-grey);
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 36px;
+    }
+}

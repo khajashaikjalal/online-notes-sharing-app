@@ -33,9 +33,12 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# firebase
+.firebase/
+firebase-debug.log*
+.firebaserc
+firestore.indexes.json
+firestore.rules
+
 # vercel
 .vercel
-
-# typescript
-*.tsbuildinfo
-next-env.d.ts

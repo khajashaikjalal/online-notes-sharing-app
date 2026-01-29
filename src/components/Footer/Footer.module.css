@@ -1,0 +1,102 @@
+.footer {
+    padding: 80px 0 40px;
+    background-color: white;
+    border-top: 1px solid var(--border-light);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 2fr repeat(3, 1fr);
+    gap: 60px;
+    margin-bottom: 60px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 700;
+    font-size: 20px;
+    margin-bottom: 24px;
+}
+
+.logoIcon {
+    width: 32px;
+    height: 32px;
+    background-color: var(--primary-orange);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logoText {
+    color: var(--text-dark);
+}
+
+.tagline {
+    color: var(--text-grey);
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.socials {
+    display: flex;
+    gap: 16px;
+}
+
+.socialLink {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--bg-cream);
+    color: var(--text-grey);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.socialLink:hover {
+    background-color: var(--primary-orange);
+    color: white;
+    transform: translateY(-4px);
+}
+
+.groupTitle {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 24px;
+}
+
+.linkGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.linkGroup a {
+    color: var(--text-grey);
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+.linkGroup a:hover {
+    color: var(--primary-orange);
+}
+
+.bottom {
+    padding-top: 40px;
+    border-top: 1px solid var(--border-light);
+    text-align: center;
+    color: var(--text-light-grey);
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
